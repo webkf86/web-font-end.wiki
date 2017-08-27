@@ -35,6 +35,9 @@ Welcome to the web-font-end wiki!<br>
 &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;常用的静态博客有：<br>
 &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;[jekyll](http://jekyllcn.com/)<br>
 &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;将纯文本转换为静态博客网站。无需自己的服务器也可搭建博客。<br>
+&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;常用的静态网站托管的web服务平台有：<br>
+&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;1)[Netlify](https://www.netlify.com/)<br>
+&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;2)[GitHub](https://github.com/)<br>
 &ensp;&ensp;&ensp;&ensp;3.CMS识别<br>
 &ensp;&ensp;&ensp;&ensp;[who am i?](http://whatweb.bugscaner.com/)<br>
 &ensp;&ensp;&ensp;&ensp;一款在线指纹识别系统,目前已支持上百种cms的源码识别,看到哪个网站设计的不错，想了解用什么源码搭建的，便可以使用它进行识别！
