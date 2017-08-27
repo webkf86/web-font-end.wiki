@@ -26,4 +26,7 @@ Welcome to the web-font-end wiki!<br>
 &ensp;&ensp;&ensp;&ensp;6.[Emmet](https://docs.emmet.io/)<br>
 &ensp;&ensp;&ensp;&ensp;这是一款强大的插件，一个能大幅度提高前端开发效率的一个工具，它能够让你在编辑器中书写CSS和HTML的缩写并且动态地拓展它,并且它也可以用于编程语言。<br>
 &ensp;&ensp;&ensp;&ensp;**四、网站整站建设**<br>
- 
+&ensp;&ensp;&ensp;&ensp;1.CMS<br>
+&ensp;&ensp;&ensp;&ensp;CMS是"Content Management System"的缩写，意为"内容管理系统"。 内容管理系统是企业信息化建设和电子政务的新宠，也是一个相对较新的市场。从一般的博客程序，新闻发布程序，到综合性的网站管理程序都可以被称为内容管理系统。CMS出现极大的实现了一些不懂编程语言的人也可实现网站的搭建，或是只要懂些web前端语言便可操作而无需后台人员，极大的缩短了开发周期，但是属于大众化，如要个性化还需另行二次开发。<br>
+&ensp;&ensp;&ensp;&ensp;CMS中使用广泛的有：<br>
+&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;DedeCMS<br>&ensp;&ensp;&ensp;&ensp;Dede织梦内容管理系统(DedeCMS)，是一个集内容发布、编辑、管理检索等于一体的网站管理系统(Web CMS)，他拥有国外CMS众多特点之外，还结合中国用户的需要，对内容管理系统概念进行明确分析和定位。
