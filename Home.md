@@ -32,12 +32,12 @@ Welcome to the web-font-end wiki!<br>
 &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;DedeCMS<br>&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;Dede织梦内容管理系统(DedeCMS)，是一个集内容发布、编辑、管理检索等于一体的网站管理系统(Web CMS)，他拥有国外CMS众多特点之外，还结合中国用户的需要，对内容管理系统概念进行明确分析和定位。<br>
 &ensp;&ensp;&ensp;&ensp;2.静态博客网站<br>
 &ensp;&ensp;&ensp;&ensp;何为静态博客，不再需要数据库，当然就不需要自己配服务器，也不需要开发评论功能，更不需要不断的更新版本——只需用心写好你的博客内容。<br>
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;常用的静态博客有：<br>
+&ensp;&ensp;&ensp;&ensp;常用的静态博客有：<br>
 &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;[jekyll](http://jekyllcn.com/)<br>
 &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;将纯文本转换为静态博客网站。无需自己的服务器也可搭建博客。<br>
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;常用的静态网站托管的web服务平台有：<br>
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;1)[Netlify](https://www.netlify.com/)<br>
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;2)[GitHub](https://github.com/)<br>
+&ensp;&ensp;&ensp;&ensp;常用的静态网站托管的web服务平台有：<br>
+&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;1)&ensp;&ensp;[Netlify](https://www.netlify.com/)<br>
+&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;2)&ensp;&ensp;[GitHub](https://github.com/)<br>
 &ensp;&ensp;&ensp;&ensp;3.CMS识别<br>
 &ensp;&ensp;&ensp;&ensp;[who am i?](http://whatweb.bugscaner.com/)<br>
 &ensp;&ensp;&ensp;&ensp;一款在线指纹识别系统,目前已支持上百种cms的源码识别,看到哪个网站设计的不错，想了解用什么源码搭建的，便可以使用它进行识别！
