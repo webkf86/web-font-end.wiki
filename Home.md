@@ -1,11 +1,12 @@
 
 Welcome to the web-font-end wiki!<br>
+#  <center>web前端记</center>
 &ensp;&ensp;&ensp;&ensp;自从事web前端以来，总感觉需要做些什么，尤其是技能这种东西，学习到手，越用越熟，但是你不知道之前或未入门之前，会觉得很难，让人有种望而生畏的感觉，但是话又说回来，一旦入了门，就势如破竹，没有解决不了的问题，正所谓“难者不会，会者不难”。为了能够对web前端有深刻的了解，能够快速的融入web前端的工作中，自己在工作之余，一边提升前端知识，一边寻找可以让自己web前端技能进一步提升的网站，经过这么一年的时间，积累的网站和实用的工具汇总如下，以便从事web前端者和想自己建站的初学者学习和使用。其中，这些知识主要涉及web前端需要学习的语言和框架，编程使用的工具，同时还介绍了一些无需后台也可实现网站整站建设的相关知识。<br>
 &ensp;&ensp;&ensp;&ensp;web前端相关知识总结如下：<br>
-&ensp;&ensp;&ensp;&ensp;一、web前端语言：<br>
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;1.HTML5<br>
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;2.CSS3<br>
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;3.JavaScript<br>
+ ### 一、web前端语言：<br>
+&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;1.[HTML5](http://www.w3school.com.cn/html5/)&ensp;&ensp;这是目前大量使用的超文本标记语言。2012年12月17日，万维网联盟（W3C）正式宣布凝结了大量网络工作者心血的HTML5规范已经正式定稿。根据W3C的发言稿称：“HTML5是开放的Web网络平台的奠基石。”<br>
+&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;2.[CSS3](http://www.w3school.com.cn/css3/index.asp)&ensp;&ensp;CSS3是CSS技术的升级版本，CSS3语言开发是朝着模块化发展的。以前的规范作为一个模块实在是太庞大而且比较复杂，所以，把它分解为一些小的模块，更多新的模块也被加入进来。这些模块包括： 盒子模型、列表模块、超链接方式 、语言模块 、背景和边框 、文字特效 、多栏布局等。<br>
+&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;3.[JavaScript](http://www.w3school.com.cn/js/index.asp)&ensp;&ensp;ECMAScript6是下一代Javascript标准。JavaScript一种直译式脚本语言，是一种动态类型、弱类型、基于原型的语言，内置支持类型。它的解释器被称为JavaScript引擎，为浏览器的一部分，广泛用于客户端的脚本语言，最早是在HTML（标准通用标记语言下的一个应用）网页上使用，用来给HTML网页增加动态功能。 <br>
 &ensp;&ensp;&ensp;&ensp;二、web前端框架<br>
 &ensp;&ensp;&ensp;&ensp;框架指的是用于简化网页设计的框架，比如：vue.js、React Native、Bootstrap、Fbootstrapp等。这类框架封装了一些功能，如html文档操作，各种漂亮的UI控件（按钮，表单等）。工作当中一般都会使用这些前端框架，一方面可以减少项目的开发周期，另一方面使用其中的UI控件可以提高页面界面的美观性。当然这其中框架对内容功能的封装也会有差别，偏重点也不一样，如Bootstrap侧重于网页的响应式，适应
 于各类终端设备（电脑、手机、平板等）上，React Native侧重于移动端上的app应用（iOS和Android）等等，根据你自己的实际情况进行学习和应用，从而发挥框架的便捷性和实用性。下面提供一些参考，以便进一步了解：<br>
