@@ -29,4 +29,12 @@ Welcome to the web-font-end wiki!<br>
 &ensp;&ensp;&ensp;&ensp;1.CMS<br>
 &ensp;&ensp;&ensp;&ensp;CMS是"Content Management System"的缩写，意为"内容管理系统"。 内容管理系统是企业信息化建设和电子政务的新宠，也是一个相对较新的市场。从一般的博客程序，新闻发布程序，到综合性的网站管理程序都可以被称为内容管理系统。CMS出现极大的实现了一些不懂编程语言的人也可实现网站的搭建，或是只要懂些web前端语言便可操作而无需后台人员，极大的缩短了开发周期，但是属于大众化，如要个性化还需另行二次开发。<br>
 &ensp;&ensp;&ensp;&ensp;CMS中使用广泛的有：<br>
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;DedeCMS<br>&ensp;&ensp;&ensp;&ensp;Dede织梦内容管理系统(DedeCMS)，是一个集内容发布、编辑、管理检索等于一体的网站管理系统(Web CMS)，他拥有国外CMS众多特点之外，还结合中国用户的需要，对内容管理系统概念进行明确分析和定位。
+&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;DedeCMS<br>&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;Dede织梦内容管理系统(DedeCMS)，是一个集内容发布、编辑、管理检索等于一体的网站管理系统(Web CMS)，他拥有国外CMS众多特点之外，还结合中国用户的需要，对内容管理系统概念进行明确分析和定位。<br>
+&ensp;&ensp;&ensp;&ensp;2.静态博客网站<br>
+&ensp;&ensp;&ensp;&ensp;何为静态博客，不再需要数据库，当然就不需要自己配服务器，也不需要开发评论功能，更不需要不断的更新版本——只需用心写好你的博客内容。<br>
+&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;常用的静态博客有：<br>
+&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;[jekyll](http://jekyllcn.com/)<br>
+&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;将纯文本转换为静态博客网站。无需自己的服务器也可搭建博客。<br>
+&ensp;&ensp;&ensp;&ensp;3.CMS识别<br>
+&ensp;&ensp;&ensp;&ensp;[who am i?](http://whatweb.bugscaner.com/)<br>
+&ensp;&ensp;&ensp;&ensp;一款在线指纹识别系统,目前已支持上百种cms的源码识别,看到哪个网站设计的不错，想了解用什么源码搭建的，便可以使用它进行识别！
