@@ -31,9 +31,9 @@ Welcome to the web-font-end wiki!<br>
 &ensp;&ensp;&ensp;&ensp;CMS是"Content Management System"的缩写，意为"内容管理系统"。 内容管理系统是企业信息化建设和电子政务的新宠，也是一个相对较新的市场。从一般的博客程序，新闻发布程序，到综合性的网站管理程序都可以被称为内容管理系统。CMS出现极大的实现了一些不懂编程语言的人也可实现网站的搭建，或是只要懂些web前端语言便可操作而无需后台人员，极大的缩短了开发周期，但是属于大众化，如要个性化还需另行二次开发。<br>
 &ensp;&ensp;&ensp;&ensp;CMS中使用广泛的有：<br>
 &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;1）&ensp;DedeCMS（国产CMS）<br>&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;Dede织梦内容管理系统(DedeCMS)，是一个集内容发布、编辑、管理检索等于一体的网站管理系统(Web CMS)，他拥有国外CMS众多特点之外，还结合中国用户的需要，对内容管理系统概念进行明确分析和定位。<br>
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;2）&ensp;[Drupal]（https://www.drupal.org/）（国外CMS）<br>
+&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;2）&ensp;[Drupal](https://www.drupal.org/)（国外CMS）<br>
 &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;Drupal是使用PHP语言编写的开源内容管理框架（CMF），它由内容管理系统（CMS）和PHP开发框架（Framework）共同构成。连续多年荣获全球最佳CMS大奖，是基于PHP语言最著名的WEB应用程序。<br>
-&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;3）&ensp;[WordPress]（https://cn.wordpress.org/）（国外CMS）<br>
+&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;3）&ensp;[WordPress](https://cn.wordpress.org/)（国外CMS）<br>
 &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;WordPress是一种使用PHP语言开发的博客平台，用户可以在支持PHP和MySQL数据库的服务器上架设属于自己的网站。也可以把 WordPress当作一个内容管理系统(CMS)来使用。<br>
 &ensp;&ensp;&ensp;&ensp;2.静态博客网站<br>
 &ensp;&ensp;&ensp;&ensp;何为静态博客，不再需要数据库，当然就不需要自己配服务器，也不需要开发评论功能，更不需要不断的更新版本——只需用心写好你的博客内容。<br>
